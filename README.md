@@ -1,3 +1,5 @@
+<a href="https://leeguanfeng.com"><img src="hello.svg" width="800" alt="A drawn figure walks in, says hi, shows Kara, NLB Seat Booking+ and HazeWatch, then walks out"></a>
+
 # Hi, I'm Lee Guan Feng
 
 I build free tools for everyday problems, and custom solutions for businesses. Singapore.
