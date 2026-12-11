@@ -1,4 +1,4 @@
-<img src="hello.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+, Lintel and SnapBite, welcomes you to his GitHub, then walks out">
+<a href="https://leeguanfeng.com"><img src="hello.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+, Lintel and SnapBite, welcomes you to his GitHub, then walks out"></a>
 
 # Hi, I'm Lee Guan Feng
 
@@ -16,6 +16,8 @@ I build free tools for everyday problems, and custom solutions for businesses. S
   <br><a href="https://github.com/lgf2111/snapbite"><img alt="Repo" src="https://img.shields.io/github/last-commit/lgf2111/snapbite?style=flat&logo=github&label=repo%20updated"></a> <a href="https://snapbite.leeguanfeng.com"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Fsnapbite.leeguanfeng.com&style=flat&logo=googlechrome&logoColor=white&label=website&up_message=live&down_message=down"></a> <a href="https://t.me/SnapBiteAI_bot"><img alt="Telegram" src="https://img.shields.io/badge/open-%40SnapBiteAI__bot-26A5E4?style=flat&logo=telegram&logoColor=white"></a>
 
 Kara, NLB Seat Booking+ and Lintel are open source under MIT.
+
+<a href="https://leeguanfeng.com"><img src="coding.svg" width="800" alt="A drawn Guan Feng types on his laptop as code fills an editor and ends with: live at leeguanfeng.com. Click to open his portfolio."></a>
 
 <p align="center">
   <a href="https://leeguanfeng.com"><img alt="Portfolio: leeguanfeng.com" src="https://img.shields.io/badge/portfolio-leeguanfeng.com-5a3fd6?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
