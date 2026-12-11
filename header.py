@@ -1,4 +1,4 @@
-"""Builds github-hello.svg: a coloured, half-body drawing of Jeff leans in from the left and waves,
+"""Builds header.svg: a coloured, half-body drawing of Jeff leans in from the left and waves,
 walks to the centre, talks (typed speech bubble + his three tools), then walks out to the right. Loops.
 
 Drawn from code in TV-anime cel style (thin even line art, wispy strand hair, tall gradient eyes) to match Jeff's look (copper-brown undercut: short faded sides, longer top falling forward as a fringe that hangs with gravity and swings with spring physics, browline
@@ -8,7 +8,7 @@ No AI imagery.
 CSS-only (GitHub strips scripts from README images). Every pose is a function of time below,
 sampled into @keyframes, so the motion is easy to retime here. Techniques from the
 svg-animation skill: pathLength=1 draw-on, cover-rect typing (works in Safari too), prefers-reduced-motion still frame.
-Run: python3 github-hello.py  (writes github-hello.svg next to this file)
+Run: python3 header.py  (writes header.svg next to this file)
 """
 import math
 from pathlib import Path

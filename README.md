@@ -1,4 +1,4 @@
-<a href="https://leeguanfeng.com"><img src="hello.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+, Lintel and SnapBite, welcomes you to his GitHub, then walks out"></a>
+<a href="https://leeguanfeng.com"><img src="header.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+, Lintel and SnapBite, welcomes you to his GitHub, then walks out"></a>
 
 # Hi, I'm Lee Guan Feng
 
@@ -17,7 +17,7 @@ I build free tools for everyday problems, and custom solutions for businesses. S
 
 Kara, NLB Seat Booking+ and Lintel are open source under MIT.
 
-<a href="https://leeguanfeng.com"><img src="coding.svg" width="800" alt="A drawn Guan Feng types on his laptop as code fills an editor and ends with: live at leeguanfeng.com. Click to open his portfolio."></a>
+<a href="https://leeguanfeng.com"><img src="footer.svg" width="800" alt="A drawn Guan Feng at his MacBook, which shows his portfolio, next to a large CHAGEE cup. He says: Click the screen to view my portfolio!"></a>
 
 <p align="center">
   <a href="https://leeguanfeng.com"><img alt="Portfolio: leeguanfeng.com" src="https://img.shields.io/badge/portfolio-leeguanfeng.com-5a3fd6?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
