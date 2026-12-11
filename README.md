@@ -17,4 +17,8 @@ I build free tools for everyday problems, and custom solutions for businesses. S
 
 Kara, NLB Seat Booking+ and Lintel are open source under MIT.
 
-[leeguanfeng.com](https://leeguanfeng.com) · [LinkedIn](https://www.linkedin.com/in/lee-guan-feng)
+<p align="center">
+  <a href="https://leeguanfeng.com"><img alt="Portfolio: leeguanfeng.com" src="https://img.shields.io/badge/portfolio-leeguanfeng.com-5a3fd6?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/lee-guan-feng"><img alt="LinkedIn: Lee Guan Feng" src="https://img.shields.io/badge/linkedin-Lee%20Guan%20Feng-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+"></a>
+  <a href="mailto:jeff@leeguanfeng.com"><img alt="Email: jeff@leeguanfeng.com" src="https://img.shields.io/badge/email-jeff%40leeguanfeng.com-2da44e?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+</p>
