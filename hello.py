@@ -1,4 +1,4 @@
-"""Builds hello.svg: a coloured, half-body drawing of Jeff leans in from the left and waves,
+"""Builds github-hello.svg: a coloured, half-body drawing of Jeff leans in from the left and waves,
 walks to the centre, talks (typed speech bubble + his three tools), then walks out to the right. Loops.
 
 Drawn from code in TV-anime cel style (thin even line art, wispy strand hair, tall gradient eyes) to match Jeff's look (copper-brown undercut: short faded sides, longer top falling forward as a fringe that hangs with gravity and swings with spring physics, browline
@@ -8,7 +8,7 @@ No AI imagery.
 CSS-only (GitHub strips scripts from README images). Every pose is a function of time below,
 sampled into @keyframes, so the motion is easy to retime here. Techniques from the
 svg-animation skill: pathLength=1 draw-on, cover-rect typing (works in Safari too), prefers-reduced-motion still frame.
-Run: python3 hello.py  (writes hello.svg next to this file)
+Run: python3 github-hello.py  (writes github-hello.svg next to this file)
 """
 import math
 from pathlib import Path
@@ -33,7 +33,7 @@ WELCOME_BUBBLE = (9.15, 12.2)   # stays up ~2 s after typing
 LINES = [("Hi! I'm Guan Feng.", 5.15, 5.85), ("I build free tools", 6.15, 6.85), ("for everyday problems.", 6.9, 7.7)]
 UNDERLINE = (7.75, 8.1)
 GESTURE = (6.8, 9.0)
-CARDS = [7.0, 7.3, 7.6]
+CARDS = [7.0, 7.3, 7.6, 7.9]
 FADE = (9.0, 9.4)
 BLINKS = [1.6, 4.2, 6.0, 8.5, 10.6]
 BROWS_UP = [(0.8, 1.7), (5.1, 5.7)]
@@ -333,6 +333,8 @@ def logo(kind):
         return '<rect width="128" height="128" rx="28" fill="#5a3fd6"/><g fill="#fff" transform="translate(64 64) scale(.74) translate(-64 -64)"><rect x="9" y="40" width="18" height="48" rx="9"/><rect x="35" y="18" width="18" height="92" rx="9"/><circle cx="64" cy="64" r="9"/><rect x="75" y="28" width="18" height="72" rx="9"/><rect x="101" y="46" width="18" height="36" rx="9"/></g>'
     if kind == "nlb":    # nlb-seatbookingplus/app/public/icon.svg
         return '<rect width="128" height="128" rx="28" fill="#0047BB"/><g fill="#fff"><rect x="30" y="50" width="14" height="60" rx="6"/><rect x="30" y="80" width="62" height="13" rx="6"/><rect x="80" y="84" width="12" height="26" rx="5"/></g><path d="M75 74C75 74 53 51 53 38a22 22 0 0 1 44 0c0 13-22 36-22 36z" fill="#F26B2E"/><circle cx="75" cy="38" r="8" fill="#fff"/>'
+    if kind == "snapbite":   # redrawn from snapbite/apps/miniapp/public/icon-192.png (no SVG in the repo)
+        return '<circle cx="64" cy="64" r="58" fill="#014cc5"/><circle cx="63" cy="62" r="33" fill="none" stroke="#fff" stroke-width="7"/><path d="M84 92 L99 99 L93 82 Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><g fill="#fff"><rect x="52" y="44" width="5" height="18" rx="2.5"/><rect x="59.5" y="44" width="5" height="18" rx="2.5"/><rect x="67" y="44" width="5" height="18" rx="2.5"/><path d="M52 58 h20 v4 q0 8 -6 10 v16 a4 4 0 0 1 -8 0 v-16 q-6 -2 -6 -10 z"/></g>'
     # lintel: sit-lintel/icon.svg
     return '<rect width="128" height="128" rx="26" fill="#da1a21"/><rect x="30" y="30" width="68" height="13" rx="5" fill="#0b0c0e"/><path d="M46 48 h14 v44 h26 v14 H46 Z" fill="#fff"/>'
 
@@ -445,7 +447,7 @@ def build():
 
     card = lambda i, x, kind, label: f'''<g transform="translate({x},78)"><g class="a pop" style="animation-name:c{i}"><svg x="-23" y="-23" width="46" height="46" viewBox="0 0 128 128">{logo(kind)}</svg><text class="lbl" x="0" y="44" text-anchor="middle">{label}</text></g></g>'''
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A drawing of Guan Feng leans in and waves, walks to the centre and says: Hi! I'm Guan Feng. I build free tools for everyday problems. He shows Kara, NLB Seat Booking+ and Lintel, says Welcome to my GitHub profile!, then walks out.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A drawing of Guan Feng leans in and waves, walks to the centre and says: Hi! I'm Guan Feng. I build free tools for everyday problems. He shows Kara, NLB Seat Booking+, Lintel and SnapBite, says Welcome to my GitHub profile!, then walks out.">
 <style>
 :root{{--ink:#24292f;--soft:#57606a;--card:#ffffff;--edge:#d0d7de;--accent:#5a3fd6;--line:#0e0f12}}
 @media (prefers-color-scheme:dark){{:root{{--ink:#e6edf3;--soft:#8b949e;--card:#161b22;--edge:#3d444d;--accent:#a08cff;--line:#6b7280}}}}
@@ -487,9 +489,10 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
  <text x="18" y="28" textLength="{ww:.1f}" lengthAdjust="spacingAndGlyphs">{WELCOME[0]}</text><rect class="a cov" style="animation-name:tyw" x="17" y="9" width="{ww + 3:.1f}" height="26"/>
 </g>
 
-{card(0, 50, "kara", "Kara")}
-{card(1, 150, "nlb", "NLB Seat Booking+")}
-{card(2, 255, "lintel", "Lintel")}
+{card(0, 45, "kara", "Kara")}
+{card(1, 135, "nlb", "NLB Seat Booking+")}
+{card(2, 225, "lintel", "Lintel")}
+{card(3, 300, "snapbite", "SnapBite")}
 
 <g class="a mv" style="animation-name:mv"><g class="a" style="animation-name:ln">
  {torso()}{arm("L")}{arm("R")}
