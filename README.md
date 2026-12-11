@@ -1,4 +1,4 @@
-<a href="https://leeguanfeng.com"><img src="hello.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+, Lintel and SnapBite, welcomes you to his GitHub, then walks out"></a>
+<img src="hello.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+, Lintel and SnapBite, welcomes you to his GitHub, then walks out">
 
 # Hi, I'm Lee Guan Feng
 
