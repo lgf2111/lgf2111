@@ -1,4 +1,4 @@
-<a href="https://leeguanfeng.com"><img src="hello.svg" width="800" alt="A drawn figure walks in, says hi, shows Kara, NLB Seat Booking+ and HazeWatch, then walks out"></a>
+<a href="https://leeguanfeng.com"><img src="hello.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+ and Lintel, welcomes you to his GitHub, then walks out"></a>
 
 # Hi, I'm Lee Guan Feng
 
