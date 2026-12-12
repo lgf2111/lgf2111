@@ -9,7 +9,6 @@ text{fill:var(--ink);font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,mo
 .cov{fill:var(--card);transform-box:fill-box;transform-origin:100% 0}
 .fb{transform-box:fill-box;transform-origin:50% 50%}
 @media (prefers-reduced-motion:reduce){.a{animation:none!important} .cov{display:none} .show{opacity:1!important} [style*="animation-name:t"]{opacity:1!important}}
-@keyframes tk{0.00%{transform:translateY(0)}3.00%{transform:translateY(0)}4.20%{transform:translateY(1.2px)}5.40%{transform:translateY(0)}6.60%{transform:translateY(1.2px)}7.80%{transform:translateY(0)}9.00%{transform:translateY(1.2px)}10.20%{transform:translateY(0)}11.40%{transform:translateY(1.2px)}12.60%{transform:translateY(0)}13.80%{transform:translateY(1.2px)}15.00%{transform:translateY(0)}16.20%{transform:translateY(1.2px)}17.40%{transform:translateY(0)}18.60%{transform:translateY(1.2px)}19.80%{transform:translateY(0)}21.00%{transform:translateY(1.2px)}22.20%{transform:translateY(0)}23.40%{transform:translateY(1.2px)}24.60%{transform:translateY(0)}25.80%{transform:translateY(1.2px)}27.00%{transform:translateY(0)}100.00%{transform:translateY(0)}}
 @keyframes bl{0.00%{transform:scaleY(1)}22.00%{transform:scaleY(.12)}23.00%{transform:scaleY(1)}76.00%{transform:scaleY(.12)}77.00%{transform:scaleY(1)}100.00%{transform:scaleY(1)}}
 @keyframes uaL{0%,100%{transform:rotate(36deg)}} @keyframes uaR{0%,100%{transform:rotate(-36deg)}}
 @keyframes faL{0.00%{transform:rotate(-112deg)}3.00%{transform:rotate(-112deg)}5.40%{transform:rotate(-107deg)}7.80%{transform:rotate(-112deg)}10.20%{transform:rotate(-107deg)}12.60%{transform:rotate(-112deg)}15.00%{transform:rotate(-107deg)}17.40%{transform:rotate(-112deg)}19.80%{transform:rotate(-107deg)}22.20%{transform:rotate(-112deg)}24.60%{transform:rotate(-107deg)}28.00%{transform:rotate(-112deg)}100.00%{transform:rotate(-112deg)}}
@@ -29,7 +28,7 @@ text{fill:var(--ink);font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,mo
  <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d5d9df"/><stop offset="1" stop-color="#a9aeb6"/></linearGradient>
  <radialGradient id="glow"><stop offset="0" stop-color="#9cc7ff"/><stop offset="1" stop-color="#9cc7ff" stop-opacity="0"/></radialGradient>
 </defs>
-<g transform="translate(210,236)"><g class="a" style="animation-name:tk"><path d="M-10.5 -146 C-10.5 -136 -11.5 -127 -16 -120 L16 -120 C11.5 -127 10.5 -136 10.5 -146 Z" fill="#fde3d0"/><path d="M-10.5 -146 C-10.5 -136 -11.5 -127 -16 -120 M10.5 -146 C10.5 -136 11.5 -127 16 -120" fill="none" stroke="#2e2424" stroke-width=".9"/>
+<g transform="translate(210,236)"><g><path d="M-10.5 -146 C-10.5 -136 -11.5 -127 -16 -120 L16 -120 C11.5 -127 10.5 -136 10.5 -146 Z" fill="#fde3d0"/><path d="M-10.5 -146 C-10.5 -136 -11.5 -127 -16 -120 M10.5 -146 C10.5 -136 11.5 -127 16 -120" fill="none" stroke="#2e2424" stroke-width=".9"/>
  <path d="M-11 -142 Q0 -133 11 -142 V-131 Q0 -125 -11 -131 Z" fill="#efbca4"/><path d="M0.6 -130 q1.4 -2 0 -3.6" fill="none" stroke="#c98a72" stroke-width=".8" stroke-linecap="round"/>
  <path class="shirt" d="M-13 -128 C-26 -124 -40 -121 -47 -116 C-51 -110 -50 -96 -48 -84 L-36 10 L36 10 L48 -84 C50 -96 51 -110 47 -116 C40 -121 26 -124 13 -128 Z" fill="#2b2d33"/>
  <path d="M-50 -110 C-56 -104 -56 -96 -52 -90 M-41 -80 L-31 8" fill="none" stroke="#40434b" stroke-width="3.5" stroke-linecap="round"/>
@@ -42,7 +41,7 @@ text{fill:var(--ink);font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,mo
 <!-- table: the top recedes from the near edge (bottom) to the far edge behind the laptop -->
 <path d="M0 220 L14 190 H358 L372 220 Z" fill="var(--table)"/>
 <path d="M14 190 H358" stroke="var(--table-edge)" stroke-width="2" stroke-linecap="round"/>
-<g transform="translate(210,236)"><g class="a" style="animation-name:tk"><g transform="translate(-48,-102)"><g class="a ua-L" style="animation-name:uaL">
+<g transform="translate(210,236)"><g><g transform="translate(-48,-102)"><g class="a ua-L" style="animation-name:uaL">
   <path d="M-10.5 10 C-12.8 28 -12 48 -9.2 64 L9.2 64 C12 48 12.8 28 10.5 10 Z" fill="#fde3d0" stroke="#2e2424" stroke-width=".9"/>
   <path d="M-3 30 L-12.2 30 C-12 46 -10.4 56 -9.2 64 L-3 64 Z" fill="#efbca4" opacity=".45"/>
   <path d="M-7 40 Q-9.5 50 -7.5 60" fill="none" stroke="#efbca4" stroke-width=".8" stroke-linecap="round"/>

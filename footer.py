@@ -123,12 +123,6 @@ def portfolio():
 
 def build():
     css = []
-    # typing: shoulders tick while he types; still afterwards
-    tick, t = [], TYPING[0]
-    while t < TYPING[1]:
-        tick += [(t, "transform:translateY(0)"), (t + 0.12, "transform:translateY(1.2px)")]
-        t += 0.24
-    css.append(kf("tk", [(0, "transform:translateY(0)")] + tick + [(TYPING[1], "transform:translateY(0)"), (T, "transform:translateY(0)")]))
     css.append(kf("bl", [(0, "transform:scaleY(1)"), (2.2, "transform:scaleY(.12)"), (2.3, "transform:scaleY(1)"), (7.6, "transform:scaleY(.12)"), (7.7, "transform:scaleY(1)"), (T, "transform:scaleY(1)")]))
     css.append(f"@keyframes uaL{{0%,100%{{transform:rotate({UA}deg)}}}} @keyframes uaR{{0%,100%{{transform:rotate({-UA}deg)}}}}")
     # forearms tap while typing (left and right out of step), then hold
@@ -174,11 +168,11 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
  <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d5d9df"/><stop offset="1" stop-color="#a9aeb6"/></linearGradient>
  <radialGradient id="glow"><stop offset="0" stop-color="#9cc7ff"/><stop offset="1" stop-color="#9cc7ff" stop-opacity="0"/></radialGradient>
 </defs>
-<g transform="translate({X},{WAIST_Y})"><g class="a" style="animation-name:tk">{h.torso()}</g></g>
+<g transform="translate({X},{WAIST_Y})"><g>{h.torso()}</g></g>
 <!-- table: the top recedes from the near edge (bottom) to the far edge behind the laptop -->
 <path d="M0 {H} L14 {TABLE_Y} H{SX - 22} L{SX - 8} {H} Z" fill="var(--table)"/>
 <path d="M14 {TABLE_Y} H{SX - 22}" stroke="var(--table-edge)" stroke-width="2" stroke-linecap="round"/>
-<g transform="translate({X},{WAIST_Y})"><g class="a" style="animation-name:tk">{h.arm("L")}{h.arm("R")}
+<g transform="translate({X},{WAIST_Y})"><g>{h.arm("L")}{h.arm("R")}
  <g transform="translate(0,-138)">{h.head()}<ellipse cx="0" cy="-20" rx="44" ry="34" fill="url(#glow)" opacity=".3"/></g>
 </g></g>
 <!-- MacBook from behind: lid leaning back (top edge longer), base on the table, Apple logo -->
