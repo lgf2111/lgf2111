@@ -83,7 +83,7 @@ def chagee_cup(x, base):
    <circle r="13" fill="none" stroke="#c9d3ea" stroke-width=".35"/>
    {wreath}
   </g>
-  <text style="font:500 6.4px -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.9px;fill:#f6f8fc"><textPath href="#cupt" startOffset="50%" text-anchor="middle">CHAGEE</textPath></text>
+  <text style="font:500 6.4px -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.9px;fill:#f6f8fc;paint-order:stroke;stroke:#152c5e;stroke-width:1.8px;stroke-linejoin:round"><textPath href="#cupt" startOffset="50%" text-anchor="middle">CHAGEE</textPath></text>
   <path d="{band(top, top + 7)}" fill="#f1f3f6"/>
   <path d="{band(base - 4, base + 1)}" fill="#f1f3f6"/>
   <path d="{body}" fill="url(#cyl)"/>
