@@ -13,7 +13,7 @@ Run: python3 footer.py  (writes footer.svg next to this file)
 import importlib.util
 from pathlib import Path
 
-_spec = importlib.util.spec_from_file_location("header", Path(__file__).parent.parent / "header" / "header.py")
+_spec = importlib.util.spec_from_file_location("header", Path(__file__).with_name("header.py"))
 h = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(h)
 
@@ -185,7 +185,7 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
 
 
 if __name__ == "__main__":
-    out = Path(__file__).with_suffix(".svg")
+    out = Path(__file__).parent.parent / "assets" / (Path(__file__).stem + ".svg")   # generators in scripts/, outputs in assets/
     out.write_text(build())
     assert SAY[2] < BUBBLE[1] and TYPING[1] < SAY[1], "talking overlaps typing or outlasts the bubble"
     print(out, out.stat().st_size, "bytes")

@@ -502,7 +502,7 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
 
 
 if __name__ == "__main__":
-    out = Path(__file__).with_suffix(".svg")
+    out = Path(__file__).parent.parent / "assets" / (Path(__file__).stem + ".svg")   # generators in scripts/, outputs in assets/
     out.write_text(build())
     # self-check: the body (plus arm reach) is off canvas at the loop seam, so the loop is seamless
     assert x_at(0) + 60 < 0 and x_at(T) - 75 > W, "loop seam visible"
