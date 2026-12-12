@@ -13,7 +13,7 @@ Run: python3 footer.py  (writes footer.svg next to this file)
 import importlib.util
 from pathlib import Path
 
-_spec = importlib.util.spec_from_file_location("header", Path(__file__).with_name("header.py"))
+_spec = importlib.util.spec_from_file_location("header", Path(__file__).parent.parent / "header" / "header.py")
 h = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(h)
 

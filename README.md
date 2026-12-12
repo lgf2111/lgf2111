@@ -1,4 +1,4 @@
-<a href="https://leeguanfeng.com"><img src="header.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+ and SnapBite, welcomes you to his GitHub, then walks out"></a>
+<a href="https://leeguanfeng.com"><img src="header/header.svg" width="800" alt="A drawn Guan Feng waves hi, walks in, introduces Kara, NLB Seat Booking+ and SnapBite, welcomes you to his GitHub, then walks out"></a>
 
 # Hi, I'm Lee Guan Feng
 
@@ -15,4 +15,4 @@ I build free tools for everyday problems, and custom solutions for businesses. S
 
 Kara and NLB Seat Booking+ are open source under MIT.
 
-<a href="https://leeguanfeng.com"><img src="footer.svg" width="800" alt="A drawn Guan Feng types on his MacBook at a wooden table next to a large CHAGEE cup, beside a window showing his portfolio. He says: Click the screen to view my portfolio!"></a>
+<a href="https://leeguanfeng.com"><img src="footer/footer.svg" width="800" alt="A drawn Guan Feng types on his MacBook at a wooden table next to a large CHAGEE cup, beside a window showing his portfolio. He says: Click the screen to view my portfolio!"></a>
