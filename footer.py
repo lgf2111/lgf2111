@@ -28,7 +28,7 @@ SX, SY, SW, SH = 380, 58, 390, 150       # portfolio window
 SAY = ("Click the screen to view my portfolio!", 3.0, 4.4)
 BUBBLE = (2.8, 9.0)
 TYPING = (0.3, 2.7)                      # he types, then stops and holds still while he talks
-TILES = [0.6, 1.0, 1.4, 1.8]
+TILES = [0.6, 1.0, 1.4]
 APPLE = "M15.6 12.4c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.1 4.8c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"
 
 
@@ -99,11 +99,11 @@ def chagee_cup(x, base):
 def portfolio():
     """Placeholder of leeguanfeng.com inside a browser window."""
     tiles = []
-    for i, (k, name) in enumerate([("kara", "Kara"), ("nlb", "NLB Seat Booking+"), ("lintel", "Lintel"), ("snapbite", "SnapBite")]):
-        x = SX + 18 + i * 90
-        tiles.append(f'''<g class="a" style="animation-name:t{i};opacity:0"><rect x="{x}" y="{SY + 84}" width="80" height="56" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-  <svg x="{x + 28}" y="{SY + 91}" width="24" height="24" viewBox="0 0 128 128">{h.logo(k)}</svg>
-  <text x="{x + 40}" y="{SY + 131}" text-anchor="middle" style="font:600 8.5px -apple-system,Helvetica,Arial,sans-serif;fill:#57606a">{name}</text></g>''')
+    for i, (k, name) in enumerate([("kara", "Kara"), ("nlb", "NLB Seat Booking+"), ("snapbite", "SnapBite")]):
+        x = SX + 18 + i * 120
+        tiles.append(f'''<g class="a" style="animation-name:t{i};opacity:0"><rect x="{x}" y="{SY + 84}" width="110" height="56" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <svg x="{x + 43}" y="{SY + 91}" width="24" height="24" viewBox="0 0 128 128">{h.logo(k)}</svg>
+  <text x="{x + 55}" y="{SY + 131}" text-anchor="middle" style="font:600 8.5px -apple-system,Helvetica,Arial,sans-serif;fill:#57606a">{name}</text></g>''')
     sans = "-apple-system,Segoe UI,Helvetica,Arial,sans-serif"
     nav = "".join(f'<text x="{SX + SW - x}" y="{SY + 42}" style="font:500 9px {sans};fill:#57606a">{t}</text>' for x, t in [(132, "Projects"), (84, "About"), (50, "Contact")])
     return f'''<clipPath id="win"><rect x="{SX}" y="{SY}" width="{SW}" height="{SH}" rx="10"/></clipPath>

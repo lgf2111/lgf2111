@@ -33,7 +33,7 @@ WELCOME_BUBBLE = (9.15, 12.2)   # stays up ~2 s after typing
 LINES = [("Hi! I'm Guan Feng.", 5.15, 5.85), ("I build free tools", 6.15, 6.85), ("for everyday problems.", 6.9, 7.7)]
 UNDERLINE = (7.75, 8.1)
 GESTURE = (6.8, 9.0)
-CARDS = [7.0, 7.3, 7.6, 7.9]
+CARDS = [7.0, 7.3, 7.6]
 FADE = (9.0, 9.4)
 BLINKS = [1.6, 4.2, 6.0, 8.5, 10.6]
 BROWS_UP = [(0.8, 1.7), (5.1, 5.7)]
@@ -447,7 +447,7 @@ def build():
 
     card = lambda i, x, kind, label: f'''<g transform="translate({x},78)"><g class="a pop" style="animation-name:c{i}"><svg x="-23" y="-23" width="46" height="46" viewBox="0 0 128 128">{logo(kind)}</svg><text class="lbl" x="0" y="44" text-anchor="middle">{label}</text></g></g>'''
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A drawing of Guan Feng leans in and waves, walks to the centre and says: Hi! I'm Guan Feng. I build free tools for everyday problems. He shows Kara, NLB Seat Booking+, Lintel and SnapBite, says Welcome to my GitHub profile!, then walks out.">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A drawing of Guan Feng leans in and waves, walks to the centre and says: Hi! I'm Guan Feng. I build free tools for everyday problems. He shows Kara, NLB Seat Booking+ and SnapBite, says Welcome to my GitHub profile!, then walks out.">
 <style>
 :root{{--ink:#24292f;--soft:#57606a;--card:#ffffff;--edge:#d0d7de;--accent:#5a3fd6;--line:#0e0f12}}
 @media (prefers-color-scheme:dark){{:root{{--ink:#e6edf3;--soft:#8b949e;--card:#161b22;--edge:#3d444d;--accent:#a08cff;--line:#6b7280}}}}
@@ -489,10 +489,9 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
  <text x="18" y="28" textLength="{ww:.1f}" lengthAdjust="spacingAndGlyphs">{WELCOME[0]}</text><rect class="a cov" style="animation-name:tyw" x="17" y="9" width="{ww + 3:.1f}" height="26"/>
 </g>
 
-{card(0, 45, "kara", "Kara")}
-{card(1, 135, "nlb", "NLB Seat Booking+")}
-{card(2, 225, "lintel", "Lintel")}
-{card(3, 300, "snapbite", "SnapBite")}
+{card(0, 60, "kara", "Kara")}
+{card(1, 165, "nlb", "NLB Seat Booking+")}
+{card(2, 270, "snapbite", "SnapBite")}
 
 <g class="a mv" style="animation-name:mv"><g class="a" style="animation-name:ln">
  {torso()}{arm("L")}{arm("R")}
