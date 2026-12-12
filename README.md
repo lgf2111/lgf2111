@@ -17,7 +17,7 @@ I build free tools for everyday problems, and custom solutions for businesses. S
 
 Kara, NLB Seat Booking+ and Lintel are open source under MIT.
 
-<a href="https://leeguanfeng.com"><img src="footer.svg" width="800" alt="A drawn Guan Feng types on his MacBook next to a large CHAGEE cup, beside a window showing his portfolio. He says: Click the screen to view my portfolio!"></a>
+<a href="https://leeguanfeng.com"><img src="footer.svg" width="800" alt="A drawn Guan Feng types on his MacBook at a wooden table next to a large CHAGEE cup, beside a window showing his portfolio. He says: Click the screen to view my portfolio!"></a>
 
 <p align="center">
   <a href="https://leeguanfeng.com"><img alt="Portfolio: leeguanfeng.com" src="https://img.shields.io/badge/portfolio-leeguanfeng.com-5a3fd6?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
