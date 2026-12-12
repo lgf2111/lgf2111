@@ -147,10 +147,10 @@ text{fill:var(--ink);font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,mo
   </g><ellipse cx="0" cy="-20" rx="44" ry="34" fill="url(#glow)" opacity=".3"/></g>
  </g>
 </g>
+<path d="M20 216 H360" stroke="var(--desk)" stroke-width="3" stroke-linecap="round"/>
 <!-- MacBook lid from behind: rounded aluminium slab, Apple logo -->
-<path d="M118 214 L104 146 Q104 140 111 140 H309 Q316 140 316 146 L302 214 Z" fill="url(#lid)" stroke="var(--line)" stroke-width="1"/>
-<path d="M118 211 H302" stroke="#8d939c" stroke-width="1.5"/>
-<g transform="translate(210,176) matrix(1.08,0,0,.78,0,0)"><path transform="translate(-10.5,-13)" d="M15.6 12.4c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.1 4.8c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z" fill="#eef1f5"/></g>
+<path d="M115 222 L110 146 Q110 140 117 140 H303 Q310 140 310 146 L305 222 Z" fill="url(#lid)" stroke="var(--line)" stroke-width="1"/>
+<g transform="translate(210,176) matrix(1.04,0,0,.86,0,0)"><path transform="translate(-10.5,-13)" d="M15.6 12.4c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.1 4.8c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z" fill="#eef1f5"/></g>
 <g>
  <clipPath id="cup"><path d="M41.0 131 L83.0 131 L78.5 215 L45.5 215 Z"/></clipPath>
  <path d="M41.0 131 L83.0 131 L78.5 215 L45.5 215 Z" fill="#1e3a78" stroke="#0e1d40" stroke-width="1"/>
@@ -168,7 +168,6 @@ text{fill:var(--ink);font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,mo
  <ellipse cx="68" cy="117.5" rx="3.2" ry="1" fill="#000"/>
  <path d="M50 120 H60" stroke="#444" stroke-width="1.2" stroke-linecap="round"/>
 </g>
-<path d="M20 216 H360" stroke="var(--desk)" stroke-width="3" stroke-linecap="round"/>
 <clipPath id="win"><rect x="380" y="58" width="390" height="150" rx="10"/></clipPath>
 <g clip-path="url(#win)">
  <rect x="380" y="58" width="390" height="150" fill="#ffffff"/>

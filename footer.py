@@ -113,7 +113,7 @@ def build():
  <path class="bub" d="M12 0h{bw - 24:.0f}a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12h-{bw - 24:.0f}a12 12 0 0 1-12-12v-1l-24 6l24 -13a12 12 0 0 1 12-12z"/>
  <text x="16" y="21" textLength="{tw:.1f}" lengthAdjust="spacingAndGlyphs">{s}</text><rect class="a cov" style="animation-name:ty" x="15" y="6" width="{tw + 3:.1f}" height="20"/>
 </g>'''
-    lid_top, lid_bot = 140, DESK_Y
+    lid_top, lid_bot = 140, H + 2   # runs off the bottom edge, so the body below is never shown
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="A drawing of Guan Feng typing on his MacBook next to a large CHAGEE cup, beside a window showing his portfolio. He says: Click the screen to view my portfolio!">
 <style>
 :root{{--ink:#24292f;--card:#ffffff;--edge:#d0d7de;--desk:#d0d7de;--line:#0e0f12}}
@@ -138,12 +138,11 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
   <g transform="translate(0,-138)">{h.head()}<ellipse cx="0" cy="-20" rx="44" ry="34" fill="url(#glow)" opacity=".3"/></g>
  </g>
 </g>
-<!-- MacBook lid from behind: rounded aluminium slab, Apple logo -->
-<path d="M{X - 92} {lid_bot} L{X - 106} {lid_top + 6} Q{X - 106} {lid_top} {X - 99} {lid_top} H{X + 99} Q{X + 106} {lid_top} {X + 106} {lid_top + 6} L{X + 92} {lid_bot} Z" fill="url(#lid)" stroke="var(--line)" stroke-width="1"/>
-<path d="M{X - 92} {lid_bot - 3} H{X + 92}" stroke="#8d939c" stroke-width="1.5"/>
-<g transform="translate({X},{lid_top + 36}) matrix(1.08,0,0,.78,0,0)"><path transform="translate(-10.5,-13)" d="{APPLE}" fill="#eef1f5"/></g>
-{chagee_cup(62, DESK_Y + 1)}
 <path d="M20 {DESK_Y + 2} H{SX - 20}" stroke="var(--desk)" stroke-width="3" stroke-linecap="round"/>
+<!-- MacBook lid from behind: rounded aluminium slab, Apple logo -->
+<path d="M{X - 95} {lid_bot} L{X - 100} {lid_top + 6} Q{X - 100} {lid_top} {X - 93} {lid_top} H{X + 93} Q{X + 100} {lid_top} {X + 100} {lid_top + 6} L{X + 95} {lid_bot} Z" fill="url(#lid)" stroke="var(--line)" stroke-width="1"/>
+<g transform="translate({X},{lid_top + 36}) matrix(1.04,0,0,.86,0,0)"><path transform="translate(-10.5,-13)" d="{APPLE}" fill="#eef1f5"/></g>
+{chagee_cup(62, DESK_Y + 1)}
 {portfolio()}
 {bubble}
 </svg>'''
