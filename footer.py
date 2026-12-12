@@ -1,5 +1,5 @@
-"""Builds footer.svg: the drawn Jeff from header.py sits behind his MacBook (lid seen
-from behind, Apple logo) and types, a large CHAGEE cup beside him. The window to the right shows a
+"""Builds footer.svg: the drawn Jeff from header.py sits behind his MacBook (lid leaning
+back so its top edge is the longer one, Apple logo foreshortened to match) and types, a large CHAGEE cup beside him. The window to the right shows a
 placeholder of his portfolio, and he says "Click the screen to view my portfolio!". The README
 wraps the image in a link to leeguanfeng.com. Loops.
 
@@ -37,20 +37,20 @@ def kf(name, frames):
 
 def chagee_cup(x, base):
     """Large CHAGEE paper cup (about 2.4:1 tall), from the official product photo."""
-    hgt, wt, wb = 112, 46, 36
+    hgt, wt, wb = 84, 42, 33
     top = base - hgt
     body = f"M{x - wt / 2} {top} L{x + wt / 2} {top} L{x + wb / 2} {base} L{x - wb / 2} {base} Z"
     half = lambda y: (wt + (wb - wt) * (y - top) / hgt) / 2
     band = lambda y0, y1: f"M{x - half(y0):.1f} {y0} L{x + half(y0):.1f} {y0} L{x + half(y1):.1f} {y1} L{x - half(y1):.1f} {y1} Z"
-    cy = top + 56
+    cy = top + 44
     leaves = "".join(f'<path d="M0 -16 q2.6 -2 0 -5 q-2.6 3 0 5z" transform="rotate({a})" fill="#fff"/>' for a in range(-150, 151, 30) if abs(a) > 25)
     return f'''<g>
  <clipPath id="cup"><path d="{body}"/></clipPath>
  <path d="{body}" fill="#1e3a78" stroke="#0e1d40" stroke-width="1"/>
  <g clip-path="url(#cup)" fill="none" stroke="#9fb4dd" stroke-width=".8" opacity=".55">
-  <path d="M{x - 26} {top + 26} q8 -6 14 2 q6 8 14 0 q6 -6 14 2 M{x - 26} {top + 92} q8 -6 14 2 q6 8 14 0 q6 -6 14 2"/>
-  <path d="M{x - 20} {top + 34} q4 6 0 12 M{x + 16} {top + 30} q-4 6 0 12 M{x - 16} {top + 78} q4 6 0 12 M{x + 18} {top + 82} q-4 6 0 12"/>
-  <circle cx="{x - 12}" cy="{top + 98}" r="3"/><circle cx="{x + 10}" cy="{top + 24}" r="3"/>
+  <path d="M{x - 26} {top + 22} q8 -6 14 2 q6 8 14 0 q6 -6 14 2 M{x - 26} {top + 68} q8 -6 14 2 q6 8 14 0 q6 -6 14 2"/>
+  <path d="M{x - 20} {top + 26} q4 6 0 12 M{x + 16} {top + 24} q-4 6 0 12 M{x - 16} {top + 58} q4 6 0 12 M{x + 18} {top + 62} q-4 6 0 12"/>
+  <circle cx="{x - 12}" cy="{top + 74}" r="3"/><circle cx="{x + 10}" cy="{top + 20}" r="3"/>
  </g>
  <path d="{band(top, top + 13)}" fill="#f4f6fa"/>
  <path d="{band(base - 6, base)}" fill="#f4f6fa" stroke="#c9ced8" stroke-width=".6"/>
@@ -139,9 +139,9 @@ text{{fill:var(--ink);font:600 {FS}px ui-monospace,SFMono-Regular,Menlo,Consolas
  </g>
 </g>
 <!-- MacBook lid from behind: rounded aluminium slab, Apple logo -->
-<path d="M{X - 104} {lid_bot} L{X - 98} {lid_top + 6} Q{X - 97} {lid_top} {X - 90} {lid_top} H{X + 90} Q{X + 97} {lid_top} {X + 98} {lid_top + 6} L{X + 104} {lid_bot} Z" fill="url(#lid)" stroke="var(--line)" stroke-width="1"/>
-<path d="M{X - 102} {lid_bot - 4} H{X + 102}" stroke="#8d939c" stroke-width="1.5"/>
-<svg x="{X - 11}" y="{lid_top + 22}" width="22" height="26" viewBox="0 0 21 24"><path d="{APPLE}" fill="#eef1f5"/></svg>
+<path d="M{X - 92} {lid_bot} L{X - 106} {lid_top + 6} Q{X - 106} {lid_top} {X - 99} {lid_top} H{X + 99} Q{X + 106} {lid_top} {X + 106} {lid_top + 6} L{X + 92} {lid_bot} Z" fill="url(#lid)" stroke="var(--line)" stroke-width="1"/>
+<path d="M{X - 92} {lid_bot - 3} H{X + 92}" stroke="#8d939c" stroke-width="1.5"/>
+<g transform="translate({X},{lid_top + 36}) matrix(1.08,0,0,.78,0,0)"><path transform="translate(-10.5,-13)" d="{APPLE}" fill="#eef1f5"/></g>
 {chagee_cup(62, DESK_Y + 1)}
 <path d="M20 {DESK_Y + 2} H{SX - 20}" stroke="var(--desk)" stroke-width="3" stroke-linecap="round"/>
 {portfolio()}
